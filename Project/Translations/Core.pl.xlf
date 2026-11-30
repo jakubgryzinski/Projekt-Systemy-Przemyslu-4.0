@@ -3,6 +3,12 @@
   <file datatype="xml" source-language="en-US" target-language="pl-PL" original="Core">
     <body>
       <group id="body">
+        <trans-unit id="Table 3718962993 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Seminar</source>
+          <target>Szkolenie</target>
+          <note from="Developer" annotates="general" priority="2">pl-PL=Szkolenie</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Seminar - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Table 3718962993 - Field 3004954119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Code</source>
           <target>Kod</target>
@@ -56,6 +62,12 @@
           <target>Cena szkolenia</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Seminar - Field Seminar Price - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4239863583 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Instructor</source>
+          <target>Instruktor</target>
+          <note from="Developer" annotates="general" priority="2">pl-PL=Instruktor</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Instructor - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 4239863583 - Field 3004954119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Code</source>
@@ -167,6 +179,7 @@
         </trans-unit>
         <trans-unit id="Table 2143111931 - Field 4200184881 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>No.</source>
+          <target>Nr</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Seminar Registration Header - Field No. - Property Caption</note>
         </trans-unit>
@@ -260,8 +273,14 @@
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Seminar Registration Header - Field Seminar Room City - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 2143111931 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Seminar Registration Header</source>
+          <target>Nagłówek rejestracji szkolenia</target>
+          <note from="Developer" annotates="general" priority="2">pl-PL=Nagłówek rejestracji szkolenia</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Seminar Registration Header - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Table 2143111931 - Field 2694504797 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Seminar Room Phone No</source>
+          <source>Seminar Room Phone No.</source>
           <target>Telefon sali szkoleniowej</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Seminar Registration Header - Field Seminar Room Phone No. - Property Caption</note>
@@ -285,20 +304,20 @@
           <note from="Xliff Generator" annotates="general" priority="3">Table Seminar Registration Header - Field Amount - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 2235904756 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Seminar Registration Line </source>
-          <target>Wiersz rejestracji szkoleń</target>
+          <source>Seminar Registration Line</source>
+          <target>Wiersz rejestracji szkolenia</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Seminar Registration Line - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 2235904756 - Field 571466171 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Seminar Registration No.</source>
-          <target>Nr rejejestracji szkolenia</target>
+          <target>Nr rejestracji szkolenia</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Seminar Registration Line - Field Seminar Registration No. - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 2235904756 - Field 3320823955 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Line No.</source>
-          <target>Nr linii</target>
+          <target>Nr wiersza</target>
           <note from="Developer" annotates="general" priority="2"/>
           <note from="Xliff Generator" annotates="general" priority="3">Table Seminar Registration Line - Field Line No. - Property Caption</note>
         </trans-unit>

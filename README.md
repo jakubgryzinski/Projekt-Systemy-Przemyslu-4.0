@@ -5,3 +5,14 @@
 ```
 &table=50010
 ```
+
+## Moduł szkoleń
+
+Projekt: `Project/`, Business Central 19, runtime AL 8.0, OnPrem.
+
+1. Skompiluj projekt w rozszerzeniu AL (`AL: Package`). Korzystaj z lokalnych symboli w `Project/.alpackages/`.
+2. Uruchom `python3 Project/Translations/translate.py` (Python 3.9+; na Windows polecenie `python`). Skrypt uzupełnia `Core.pl.xlf` na podstawie identyfikatorów wygenerowanych w `*.g.xlf` i polskich komentarzy AL.
+3. Ponownie wykonaj `AL: Package`, aby dołączyć pełne tłumaczenia.
+
+W izolowanej firmie testowej ustaw konto K/G w **Ustawienia sprzedaży i należności → Moduł szkoleń**, z księgowaniem bezpośrednim i właściwymi grupami księgowymi. Administrator przypisuje profil **Manager szkoleń** ręcznie. Rozszerzenie nie zmienia profili użytkowników ani nie księguje faktur automatycznie.
+
