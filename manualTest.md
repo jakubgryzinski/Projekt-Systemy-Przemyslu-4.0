@@ -13,6 +13,12 @@ W **Kontaktach** wybierz lub dodaj osoby **A1 i A2** powiązane z nabywcą A ora
 
 ## 3. Szkolenie, instruktorzy i sala — nasze
 
+| Tabela w projekcie | Polska nazwa | Strona w BC |
+| --- | --- | --- |
+| 50010 `Seminar` | Szkolenie | Szkolenia |
+| 50020 `Instructor` | Instruktor | Instruktorzy |
+| 50030 `Seminar Room` | Sala szkoleniowa | Sale szkoleniowe |
+
 - **Szkolenia → Nowy:** kod `TEST-EXCEL`, nazwa `Excel`, czas `1,5`, minimum `1`, maksimum `3`, cena `100`.
   → Nazwa szukana to `EXCEL`. Po zmianie rekordu data ostatniej modyfikacji odpowiada dacie roboczej BC.
 - **Instruktorzy:** dodaj Pracownika i wybierz zasób typu Osoba; dodaj Podwykonawcę i wybierz dostawcę.
@@ -21,6 +27,11 @@ W **Kontaktach** wybierz lub dodaj osoby **A1 i A2** powiązane z nabywcą A ora
   → Miasto uzupełnia się po wyborze kodu pocztowego.
 
 ## 4. Rejestracja i uczestnicy — nasze
+
+| Tabela w projekcie | Polska nazwa | Strona w BC |
+| --- | --- | --- |
+| 50040 `Seminar Registration Header` | Nagłówek rejestracji szkolenia | Rejestracje szkoleń → Kartoteka rejestracji szkolenia |
+| 50050 `Seminar Registration Line` | Wiersz rejestracji szkolenia | Uczestnicy — część kartoteki rejestracji |
 
 - **Rejestracje szkoleń → Nowy:** nr `TEST-R1`, szkolenie `TEST-EXCEL`, data początkowa, instruktor i sala `TEST-SALA`.
   → Kopiują się dane szkolenia i sali, pojawia się nazwa instruktora. Data księgowania to data robocza BC.
