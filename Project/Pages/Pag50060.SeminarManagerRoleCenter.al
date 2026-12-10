@@ -1,7 +1,6 @@
 page 50060 "Seminar Manager Role Center"
 {
     PageType = RoleCenter;
-    ApplicationArea = All;
     Caption = 'Seminar Manager', Comment = 'pl-PL=Manager szkoleń';
 
     actions

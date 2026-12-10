@@ -2,7 +2,6 @@ page 50011 "Seminar Card"
 {
     PageType = Card;
     SourceTable = Seminar;
-    ApplicationArea = All;
     Caption = 'Seminar Card', Comment = 'pl-PL=Kartoteka szkolenia';
     DataCaptionFields = Code, Name;
 

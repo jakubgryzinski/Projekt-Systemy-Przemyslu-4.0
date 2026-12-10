@@ -2,7 +2,6 @@ page 50041 "Seminar Registration Card"
 {
     PageType = Card;
     SourceTable = "Seminar Registration Header";
-    ApplicationArea = All;
     Caption = 'Seminar Registration Card', Comment = 'pl-PL=Kartoteka rejestracji szkolenia';
     DataCaptionFields = "No.", "Seminar Name";
 

@@ -3,7 +3,6 @@ page 50050 "Seminar Registration Subpage"
     PageType = ListPart;
     SourceTable = "Seminar Registration Line";
     SourceTableView = sorting("Seminar Registration No.", "Line No.");
-    ApplicationArea = All;
     Caption = 'Participants', Comment = 'pl-PL=Uczestnicy';
     AutoSplitKey = true;
     DelayedInsert = true;

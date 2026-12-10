@@ -2,7 +2,6 @@ page 50031 "Seminar Room Card"
 {
     PageType = Card;
     SourceTable = "Seminar Room";
-    ApplicationArea = All;
     Caption = 'Seminar Room Card', Comment = 'pl-PL=Kartoteka sali szkoleniowej';
     DataCaptionFields = Code, Name;
 
