@@ -166,7 +166,6 @@ table 50040 "Seminar Registration Header"
                 RegistrationLine.SetRange(Registered, false);
                 if RegistrationLine.IsEmpty() then
                     exit;
-                // Background callers leave existing prices unchanged: no implicit consent.
                 if not GuiAllowed() then
                     exit;
                 if not Confirm(UpdatePricesQst, false) then
@@ -243,8 +242,6 @@ table 50040 "Seminar Registration Header"
         Error(RenameErr);
     end;
 
-    // All registration writers lock/read the header before reading or writing lines.
-    // Keep the lock until the caller's transaction completes; never COMMIT here.
     procedure CheckCapacity(AdditionalParticipants: Integer)
     var
         RegistrationLine: Record "Seminar Registration Line";
@@ -278,7 +275,6 @@ table 50040 "Seminar Registration Header"
         StoredHeader: Record "Seminar Registration Header";
     begin
         StoredHeader.LockTable();
-        // A new header does not yet exist; retain this record's proposed values.
         if not StoredHeader.Get("No.") then
             exit;
     end;

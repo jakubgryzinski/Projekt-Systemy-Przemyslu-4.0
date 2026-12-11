@@ -289,7 +289,6 @@ table 50050 "Seminar Registration Line"
             exit(false);
         if Amount <> Round("Seminar Price", AmountPrecision()) - "Line Discount Amount" then
             exit(false);
-        // Either percentage or monetary input can be authoritative after rounding.
         exit(("Line Discount Amount" = Round("Seminar Price" * "Line Discount %" / 100, AmountPrecision())) or
              ("Line Discount %" = DiscountPercent()));
     end;
